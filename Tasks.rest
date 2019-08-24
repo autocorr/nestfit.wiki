@@ -18,3 +18,12 @@ HDF5 post-processing
 --------------------
 * Weighted model prior for number of components
 * Weighted empirical priors for second run
+
+Performance
+-----------
+* Test impact of chunking on HDF5 write speeds
+
+Testing
+-------
+* Check astropy package `template <https://github.com/astropy/package-template>`_ repository for example of ``pytest``
+* Refactor tests for (1) consistency with pyspeckit and (2) benchmarks.
