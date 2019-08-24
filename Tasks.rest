@@ -1,0 +1,20 @@
+Top Level
+---------
+* Refactor ``PriorTransformer`` to accept arrays instead of hard-coding IRDC values
+* Refactor ``AmmoniaSpectrum`` to accept arrays to avoid unnecessary copies
+
+Prior Framework
+---------------
+* Implement dependent velocity prior with forced separation offset
+* Implement dependent prior for covariant Tex/N
+
+Parameter products
+------------------
+* Parameter maps of marginals (maximum likelihood, median, etc)
+* Property by LSR velocity
+* PDF cubes for each parameter
+
+HDF5 post-processing
+--------------------
+* Weighted model prior for number of components
+* Weighted empirical priors for second run
