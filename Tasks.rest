@@ -19,6 +19,11 @@ HDF5 post-processing
 * Weighted model prior for number of components
 * Weighted empirical priors for second run
 
+Visualization
+-------------
+* Parameter map plots, number of components
+* Corner plots using `fastKDE <https://pypi.org/project/fastkde>`_ from posteriors
+
 Performance
 -----------
 * Test impact of chunking on HDF5 write speeds
