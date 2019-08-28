@@ -3,6 +3,7 @@ Top Level
 * Refactor ``PriorTransformer`` to accept arrays instead of hard-coding IRDC values
 * Refactor ``AmmoniaSpectrum`` to accept arrays to avoid unnecessary copies
 * Change to folder-based HDF5 store file to hide process-based files and virtual store
+* Add kinetic temperature calculations to the HDF5 when dumping
 
 Prior Framework
 ---------------
