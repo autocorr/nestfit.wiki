@@ -1,0 +1,6 @@
+Input Data
+----------
+* The spectral axis must be in frequency units of Hertz
+* The intensity must be in brightness temperature units of Kelvin
+* The spectral axis must be in increasing order (low to high frequency)
+* The spectrum must be contiguous and without gaps in frequency
