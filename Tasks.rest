@@ -2,7 +2,7 @@ Top Level
 ---------
 * Refactor ``PriorTransformer`` to accept arrays instead of hard-coding IRDC values
 * Refactor ``CubeStack`` to remove dependency on pyspeckit, only spectral-cube
-* Change to folder-based HDF5 store file to hide process-based files and virtual store
+* Change to folder-based HDF5 store file to hide process-based files and virtual store. Create a wrapper class ``StoreFile`` that takes a number of threads and handles the linking.
 * Add kinetic temperature calculations to the HDF5 when dumping
 
 Prior Framework
