@@ -25,7 +25,7 @@ HDF5 post-processing
 Visualization
 -------------
 * Parameter map plots, number of components
-* Corner plots using `fastKDE <https://pypi.org/project/fastkde>`_ from posteriors
+* Corner plots using `fastKDE <https://pypi.org/project/fastkde>`_ from posteriors. See Krumholz & McKee (2019) for example of good corner plots.
 
 Performance
 -----------
