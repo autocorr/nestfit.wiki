@@ -5,33 +5,36 @@ Top Level
 * Add kinetic temperature calculations to the HDF5 when dumping
 
 Prior Framework
----------------
-* Refactor ``PriorTransformer`` to accept arrays instead of hard-coding IRDC values
-* Create classes for different kinds of priors (1) independent, (2) dependent prior on previous values, (3) dependent covariant values.
+===============
 * Implement dependent velocity prior with forced separation offset. This kind of dependent prior should also be adaptable to all other parameters, such as velocity dispersion (narrow and broad).
 * Implement dependent prior for covariant Tex/N
 
 Parameter products
-------------------
+==================
 * Parameter maps of marginals (maximum likelihood, median, etc)
 * Property by LSR velocity
 * PDF cubes for each parameter
 
 HDF5 post-processing
---------------------
+====================
 * Weighted model prior for number of components
 * Weighted empirical priors for second run
 
 Visualization
--------------
+=============
 * Parameter map plots, number of components
 * Corner plots using `fastKDE <https://pypi.org/project/fastkde>`_ from posteriors. See Krumholz & McKee (2019) for example of good corner plots.
 
 Performance
------------
+===========
 * Test impact of chunking on HDF5 write speeds
 
 Testing
--------
+=======
 * Check astropy package `template <https://github.com/astropy/package-template>`_ repository for example of ``pytest``
 * Refactor tests for (1) consistency with pyspeckit and (2) benchmarks.
+
+Completed
+---------
+* Refactored prior transformers to accept arrays from Python and not have it hard-coded for the IRDCs within the Cython code.
+* Refactored prior transformation function into ``Prior`` objects for each variable. Now it is more flexible to swap in different kinds of priors (free independent, ordered, dependent) for each parameter.
