@@ -1,7 +1,5 @@
 Top Level
 ---------
-* Refactor ``CubeStack`` to remove dependency on pyspeckit, only spectral-cube
-* Change to folder-based HDF5 store file to hide process-based files and virtual store. Create a wrapper class ``StoreFile`` that takes a number of threads and handles the linking.
 * Add kinetic temperature calculations to the HDF5 when dumping
 
 Prior Framework
@@ -12,13 +10,13 @@ Prior Framework
 Parameter products
 ==================
 * Parameter maps of marginals (maximum likelihood, median, etc)
-* Property by LSR velocity
+* Property cubes by LSR velocity
 * PDF cubes for each parameter
 
 HDF5 post-processing
 ====================
-* Weighted model prior for number of components
-* Weighted empirical priors for second run
+* Weighted model prior for updated number of components
+* Weighted empirical priors from the neighbourhood of points for second run
 
 Visualization
 =============
@@ -27,7 +25,7 @@ Visualization
 
 Performance
 ===========
-* Test impact of chunking on HDF5 write speeds
+* Test impact of chunking on HDF5 write speeds.
 
 Testing
 =======
@@ -38,3 +36,5 @@ Completed
 ---------
 * Refactored prior transformers to accept arrays from Python and not have it hard-coded for the IRDCs within the Cython code.
 * Refactored prior transformation function into ``Prior`` objects for each variable. Now it is more flexible to swap in different kinds of priors (free independent, ordered, dependent) for each parameter.
+* Change to folder-based HDF5 store file to hide process-based files and virtual store. Create a wrapper class ``StoreFile`` that takes a number of threads and handles the linking.
+* Refactor ``CubeStack`` to remove dependency on pyspeckit, only spectral-cube. The implementation now uses the pyspeckit code to generate the spectral axes, but uses spectral-cube for the cubes and not the pyspeckit CubeStack class.
