@@ -1,6 +1,7 @@
 Top Level
 ---------
-* Add kinetic temperature calculations to the HDF5 when dumping
+* Add kinetic temperature calculations to the HDF5 when dumping, new dataset.
+* Add "integrated intensity" to the HDF5 when dumping. Compute the spectra from the posterior samples and then discrete sum along the axis to get K km/s. Add method to spectrum class to sum spectrum and return value, then call ``amm_predict`` functions on spectrum and call sum method.
 
 Prior Framework
 ===============
