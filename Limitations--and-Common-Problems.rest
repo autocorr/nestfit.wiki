@@ -7,4 +7,6 @@ Please note that in the current implementation there are several limitations and
 * The spectral axis must be in increasing order (low to high frequency)
 * The first two channels must be contiguous (they are used to calculate the channel-width)
 
+Common Problems
+---------------
 Please verify that the frequency axis contains the LSR centroid velocities given by the prior. For example, if the prior contains velocities (-3, +3) km/s, but the spectrum ranges over (40, 80) km/s, then the code will return a blank spectrum. To avoid this, make sure to include the systemic velocity in the relevant prior.
