@@ -33,6 +33,12 @@ Testing
 * Check astropy package `template <https://github.com/astropy/package-template>`_ repository for example of ``pytest``
 * Refactor tests for (1) consistency with pyspeckit and (2) benchmarks.
 
+Applications
+============
+* Other molecular lines with hyperfine structure: N2H+, HCN
+* Faraday rotation measure
+* Zeeman effect profiles
+
 Completed
 ---------
 * Refactored prior transformers to accept arrays from Python and not have it hard-coded for the IRDCs within the Cython code.
