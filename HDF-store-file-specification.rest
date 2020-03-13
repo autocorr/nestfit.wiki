@@ -48,12 +48,36 @@ The data stored in the HDF table file has the following specification. Group nam
                     = map_params     (n=1)
                     = marginals      (n=2)
                     = posteriors     (n=2)
-        * aggregate : post-processing aggregate products
-            * independent
-            = hist_bins            (n=2)
-            = nbest_MAP_cube       (n=4)
-            = nbest_image          (n=2)
-            = nbest_marginals_cube (n=5)
-            = post_hists           (n=4)
+        * products : post-processing aggregate products
+            = nbest                (n=2; b, l)
+            = evidence             (n=3; m, b, l)
+            = evidence_err         (n=3; m, b, l)
+            = AIC                  (n=3; m, b, l)
+            = AICc                 (n=3; m, b, l)
+            = BIC                  (n=3; m, b, l)
+            = conv_evidence        (n=3; m, b, l)
+            = conv_nbest           (n=2; b, l)
+            = marg_quantiles       (n=1; M)
+            = nbest_MAP            (n=4; m, p, b, l)
+            = nbest_marginals      (n=5; m, p, M, b, l)
+            = pdf_bins             (n=2; p, h)
+            = post_pdfs            (n=5; m, p, h, b, l)
+            = conv_post_pdfs       (n=5; m, p, h, b, l)
+            = conv_marginals       (n=5; m, p, M, b, l)
+            = peak_intensity       (n=4; t, m, b, l)
+            = integrated_intensity (n=4; t, m, b, l)
+            = hf_deblended         (n=5; t, m, S, b, l)
         * full_header : all header keywords stored as attributes
         * simple_header : subset of coordinate system related header keywords
+
+Product dimensions keywords:
+  * b: latitude pixel index
+  * l: longitude pixel index
+  * p: model parameter
+  * m: model component number
+  * M: marginal distribution quantile
+  * h: marginal PDF bin
+  * t: transition
+  * S: spectral channel
+
+Data product arrays are strided in the C convention with fastest varying index being furthest to the right. They are optimized for displaying maps of a given parameter combination.
