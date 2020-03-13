@@ -1,7 +1,7 @@
 Top Level
 ---------
-* Add kinetic temperature calculations to the HDF5 when dumping, new dataset.
-* Add "integrated intensity" to the HDF5 when dumping. Compute the spectra from the posterior samples and then discrete sum along the axis to get K km/s. Add method to spectrum class to sum spectrum and return value, then call ``amm_predict`` functions on spectrum and call sum method.
+* Add kinetic temperature calculations to the HDF5 when dumping, new dataset. Interpolate the Swift relation.
+* Gaussian line fitter
 
 Prior Framework
 ===============
@@ -12,17 +12,15 @@ Parameter products
 ==================
 * Parameter maps of marginals (maximum likelihood, median, etc)
 * Property cubes by LSR velocity
-* PDF cubes for each parameter
 
 HDF5 post-processing
 ====================
-* Weighted model prior for updated number of components
-* Weighted empirical priors from the neighbourhood of points for second run
+* Re-organize datasets into hierarchy of groups (metrics, quantiles, pdfs, etc.)
 
 Visualization
 =============
 * Parameter map plots, number of components
-* Corner plots using `fastKDE <https://pypi.org/project/fastkde>`_ from posteriors. See Krumholz & McKee (2019) for example of good corner plots.
+* Corner plots using `GetDist`. See Krumholz & McKee (2019) for example of good corner plots.
 
 Performance
 ===========
@@ -45,3 +43,6 @@ Completed
 * Refactored prior transformation function into ``Prior`` objects for each variable. Now it is more flexible to swap in different kinds of priors (free independent, ordered, dependent) for each parameter.
 * Change to folder-based HDF5 store file to hide process-based files and virtual store. Create a wrapper class ``StoreFile`` that takes a number of threads and handles the linking.
 * Refactor ``CubeStack`` to remove dependency on pyspeckit, only spectral-cube. The implementation now uses the pyspeckit code to generate the spectral axes, but uses spectral-cube for the cubes and not the pyspeckit CubeStack class.
+* Add "integrated intensity" to the HDF5 as a post-processing step. Compute the spectra from the maximum a posteriori value and then discrete sum along the axis to get summed brightness temperature (multiplied by channel width to get K km/s). Add method to spectrum class to sum spectrum and return value. An alternative method is to add an extra (unused) parameter in the MultiNest run, and store the value in utheta. This way the integrated intensity of all posterior samples will be stored.
+* Weighted model prior for updated number of components. The convolved products are pre-pended with the "conv_" label.
+* PDF cubes for each parameter. These are stored under "post_pdfs" and "conv_post_pdfs".
