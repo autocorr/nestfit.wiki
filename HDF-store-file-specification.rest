@@ -44,10 +44,10 @@ The data stored in the HDF table file has the following specification. Group nam
                     - ncomp
                     - null_lnZ
                     - par_names
-                    = bestfit_params (n=1; p)
-                    = map_params     (n=1; p)
-                    = marginals      (n=2; M, p)
-                    = posteriors     (n=2; n, p+2)
+                    = bestfit_params (n=1; p*m)
+                    = map_params     (n=1; p*m)
+                    = marginals      (n=2; M, p*m)
+                    = posteriors     (n=2; n, p*m+2)
         * products : post-processing aggregate products
             = nbest                (n=2; b, l)
             = evidence             (n=3; m, b, l)
