@@ -44,10 +44,10 @@ The data stored in the HDF table file has the following specification. Group nam
                     - ncomp
                     - null_lnZ
                     - par_names
-                    = bestfit_params (n=1)
-                    = map_params     (n=1)
-                    = marginals      (n=2)
-                    = posteriors     (n=2)
+                    = bestfit_params (n=1; p)
+                    = map_params     (n=1; p)
+                    = marginals      (n=2; M, p)
+                    = posteriors     (n=2; n, p+2)
         * products : post-processing aggregate products
             = nbest                (n=2; b, l)
             = evidence             (n=3; m, b, l)
@@ -71,6 +71,7 @@ The data stored in the HDF table file has the following specification. Group nam
         * simple_header : subset of coordinate system related header keywords
 
 Product dimensions keywords:
+  * n: number of samples
   * b: latitude pixel index
   * l: longitude pixel index
   * p: model parameter
