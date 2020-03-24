@@ -1,11 +1,10 @@
 Top Level
 ---------
 * Add kinetic temperature calculations to the HDF5 when dumping, new dataset. Interpolate the Swift relation.
-* Gaussian line fitter
+* Refactor model framework and add Gaussian line fitter
 
 Prior Framework
 ===============
-* Implement dependent velocity prior with forced separation offset. This kind of dependent prior should also be adaptable to all other parameters, such as velocity dispersion (narrow and broad).
 * Implement dependent prior for covariant Tex/N
 
 Parameter products
@@ -46,3 +45,4 @@ Completed
 * Add "integrated intensity" to the HDF5 as a post-processing step. Compute the spectra from the maximum a posteriori value and then discrete sum along the axis to get summed brightness temperature (multiplied by channel width to get K km/s). Add method to spectrum class to sum spectrum and return value. An alternative method is to add an extra (unused) parameter in the MultiNest run, and store the value in utheta. This way the integrated intensity of all posterior samples will be stored.
 * Weighted model prior for updated number of components. The convolved products are pre-pended with the "conv_" label.
 * PDF cubes for each parameter. These are stored under "post_pdfs" and "conv_post_pdfs".
+* Implemented dependent velocity prior with forced separation offset based on the widths of both components, the "resolved width prior". This should work for other parameters that are similarly functionally dependent, but is meant specifically for centroid and dispersion.
