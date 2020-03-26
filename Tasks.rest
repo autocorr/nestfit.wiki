@@ -35,6 +35,7 @@ Applications
 * Other molecular lines with hyperfine structure: N2H+, HCN
 * Faraday rotation measure
 * Zeeman effect profiles
+* RADEX grid interpolation for model fitting
 
 Completed
 ---------
