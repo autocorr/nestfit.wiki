@@ -1,7 +1,6 @@
 Top Level
 ---------
-* Add kinetic temperature calculations to the HDF5 when dumping, new dataset. Interpolate the Swift relation.
-* Refactor model framework and add Gaussian line fitter
+* Complete Gaussian line fitter
 
 Prior Framework
 ===============
@@ -47,3 +46,5 @@ Completed
 * Weighted model prior for updated number of components. The convolved products are pre-pended with the "conv_" label.
 * PDF cubes for each parameter. These are stored under "post_pdfs" and "conv_post_pdfs".
 * Implemented dependent velocity prior with forced separation offset based on the widths of both components, the "resolved width prior". This should work for other parameters that are similarly functionally dependent, but is meant specifically for centroid and dispersion.
+* Added flag for using the kinetic temperature and converting to a rotation temperature using the Swift et al. approximation ("cold ammonia").
+* Abstracted the model framework for other models. New extensions may be added in the ``nestfit/models`` directory or built locally by including the ``nestfit/core/core.pxd`` declarations.
