@@ -8,7 +8,7 @@ The ``run`` function takes a series of parameters (described in the MultiNest `d
 
 Priors
 ------
-Inverse transform sampling and quantile functions.
+Inverse transform sampling and quantile functions (describe ``utheta`` unit cube parameter pointer).
 
 Models
 ------
