@@ -9,7 +9,7 @@ Please note that in the current implementation there are several limitations and
 
 Native code
 -----------
-For performance, the Cython extension module is compiled with aggressive optimization flags, including ones that compile the shared object file specifically for the native CPU architecture of the host system (the ``-march=native`` and ``-mtune=native`` flags). This means that ``nestfit`` must be compiled on the host that the execution is to be performed on, or at least machines that have the same CPU. This can lead to problems if ``nestfit`` is compiled on your local work station, installed into your Python distribution on a shared network filesystem, and then executed on a separate machine, such as a computing cluster node. In this situation, the extension module needs to be re-compiled (go to the package directory and run ``make``).
+For performance, the Cython extension module is compiled with aggressive optimization flags, including ones that compile the shared object file specifically for the native CPU architecture of the host system (the ``-march=native`` and ``-mtune=native`` flags). This means that NestFit must be compiled on the host that the execution is to be performed on, or at least machines that have the same CPU. This can lead to problems if NestFit is compiled on your local work station, installed into your Python distribution on a shared network filesystem, and then executed on a separate machine, such as a computing cluster node. In this situation, the extension module needs to be re-compiled (go to the package directory and run ``make``).
 
 Misc common problems
 --------------------
