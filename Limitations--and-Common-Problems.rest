@@ -9,7 +9,7 @@ Please note that in the current implementation there are several limitations and
 
 Priors
 ------
-Always test your priors by making sure that transforming a unit-cube value of all zeros or all ones returns a set of valid parameter values.
+Always test your priors by making sure that transforming a unit-cube value of all zeros or all ones returns a set of valid parameter values. A common but difficult to debug error occurs when the prior transformer inserts spurious or NaN values. The ``Distribution`` class uses a linear interpolation to invert the CDF into a PPF, and this can be a source of errors if there are large ranges where the PDF is exactly equal to zero.
 
 Native code
 -----------
