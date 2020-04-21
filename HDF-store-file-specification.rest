@@ -75,9 +75,9 @@ The data stored in the HDF table file has the following specification. Group nam
       * b: latitude pixel index
       * l: longitude pixel index
       * p: model parameter
-      * r: max component number of run
       * m: model component number
       * M: marginal distribution quantile
+      * r: run number (ie, the index for the 1-comp run, 2-comp run, etc.)
       * h: marginal PDF bin
       * t: transition
       * S: spectral channel
