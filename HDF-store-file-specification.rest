@@ -59,6 +59,7 @@ The data stored in the HDF table file has the following specification. Group nam
             = conv_nbest           (n=2; b, l)
             = marg_quantiles       (n=1; M)
             = nbest_MAP            (n=4; m, p, b, l)
+            = nbest_bestfit        (n=4; m, p, b, l)
             = nbest_marginals      (n=5; m, p, M, b, l)
             = pdf_bins             (n=2; p, h)
             = post_pdfs            (n=5; r, m, p, h, b, l)
