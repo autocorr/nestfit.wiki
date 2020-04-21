@@ -70,7 +70,7 @@ The data stored in the HDF table file has the following specification. Group nam
         * full_header : all header keywords stored as attributes
         * simple_header : subset of coordinate system related header keywords
 
-    Product dimensions keywords:
+    Product dimension key codes:
       * n: number of samples
       * b: latitude pixel index
       * l: longitude pixel index
