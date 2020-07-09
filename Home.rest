@@ -1,1 +1,1 @@
-Welcome to the NestFit wiki! The official documentation is located at https://nestfit.readthedocs.io . This wiki contains developer notes and other resources.
+Welcome to the NestFit wiki! The official documentation is located at https://nestfit.readthedocs.io and the `docs/` directory of the repository. This wiki contains developer notes and other resources.
